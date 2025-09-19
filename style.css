@@ -1,0 +1,102 @@
+/* Reset and base styles */
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to right, #37474f, #6a1b9a);
+    font-family: 'Segoe UI', sans-serif;
+    color: #ffffff;
+}
+
+/* Container */
+.container {
+    max-width: 1000px;
+    margin: 60px auto;
+    background: rgba(255, 255, 255, 0.06);
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(10px);
+}
+
+/* Headings */
+h1, h2, h3, h4, h5 {
+    color: #ffffff;
+}
+
+/* Buttons */
+button, .btn, input[type="submit"] {
+    background: linear-gradient(to right, #f06292, #ab47bc);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+button:hover, .btn:hover, input[type="submit"]:hover {
+    background: linear-gradient(to right, #ab47bc, #6a1b9a);
+}
+
+/* Form Fields */
+input[type="text"], select, input[type="email"], input[type="password"], textarea {
+    padding: 10px;
+    width: 100%;
+    border: 2px solid #ce93d8;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    background-color: #f3e5f5;
+    color: #212121;
+}
+
+/* Tables */
+.table-container {
+    overflow-x: auto;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+th, td {
+    padding: 12px;
+    border: 1px solid #ce93d8;
+    text-align: center;
+    color: #212121;
+}
+th {
+    background-color: #ab47bc;
+    color: white;
+}
+tr:nth-child(even) td {
+    background-color: #fce4ec;
+}
+tr:nth-child(odd) td {
+    background-color: #f8bbd0;
+}
+
+/* Cards / Lists */
+.list-group-item {
+    border: none;
+    padding: 20px;
+    margin: 10px 0;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.07);
+    font-weight: bold;
+    transition: background 0.2s;
+    color: #ffffff;
+}
+.list-group-item:hover {
+    background: rgba(255, 255, 255, 0.15);
+    color: #ffffff;
+}
+
+/* Navbar / Topbar */
+nav, .navbar, .top-bar {
+    background: #212121 !important;
+    color: white;
+}
+
+/* Utility spacing */
+.black-box {
+    margin-top: 100px;
+}
